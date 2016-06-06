@@ -1,7 +1,7 @@
 ## Welcome to the AdminDashboard Flarum Extension wiki!
 
 ### Wiki:
-- [TODO] How to add your own widget to the dashboard
+- [How To Add Your Own Widget To The Dashboard](https://github.com/datitisev/flarum-ext-admindashboard/wiki/How-To-Add-Your-Own-Widget)
 
 ### Links:
 
