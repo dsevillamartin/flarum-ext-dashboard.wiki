@@ -14,7 +14,7 @@ First, add the following to the `require` in **your** extension's `composer.json
 ```json
 "datitisev/flarum-ext-dashboard": "^0.1.0-beta.5"
 ```
-Then run `composer update` on the Flarum root directory. **Never run `composer.update` on the extension's folder**
+Then run `composer update` on the Flarum root directory. **Never run `composer update` on the extension's folder**
 
 #### Javascript
 Sorry, not ready for this yet :wink:  
