@@ -1,5 +1,3 @@
-# How To Add Your Own Widget
-
 ### Set Up
 
 So, how do we add our own widget to the dashboard? It's very simple.  
